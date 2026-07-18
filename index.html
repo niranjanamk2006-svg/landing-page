@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pixel Forge | Web Design Studio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER / NAVIGATION ============ -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#" class="logo">Pixel<span>Forge</span></a>
+
+      <!-- Simple hamburger icon for mobile (CSS-only toggle using checkbox) -->
+      <input type="checkbox" id="menu-toggle" />
+      <label for="menu-toggle" class="menu-btn" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </label>
+
+      <!-- Navigation links (comes after the checkbox so :checked can target it) -->
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#gallery">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO SECTION ============ -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>We Build Websites That <span>Stand Out</span></h1>
+        <p>
+          Hi, I'm a frontend developer who loves turning ideas into clean,
+          responsive websites. Let's create something memorable for your brand.
+        </p>
+        <a href="#contact" class="btn btn-primary">Get Started</a>
+        <a href="#services" class="btn btn-outline">See Services</a>
+      </div>
+      <div class="hero-image">
+        <img
+          src="https://images.pexels.com/photos/270408/pexels-photo-270408.jpeg?auto=compress&cs=tinysrgb&w=800"
+          alt="A workspace with laptop and design tools"
+        />
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT / FEATURES SECTION ============ -->
+  <section class="about" id="about">
+    <div class="container">
+      <h2 class="section-title">Why Choose Me</h2>
+      <p class="section-subtitle">A few things that make my work different</p>
+
+      <!-- Three column grid for features -->
+      <div class="features-grid">
+        <div class="feature">
+          <div class="feature-icon">⚡</div>
+          <h3>Fast Loading</h3>
+          <p>Lightweight code and optimized images so your site loads quickly on any device.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">📱</div>
+          <h3>Mobile Friendly</h3>
+          <p>Every layout I build looks great on phones, tablets, and desktops alike.</p>
+        </div>
+        <div class="feature">
+          <div class="feature-icon">🎨</div>
+          <h3>Clean Design</h3>
+          <p>I focus on simple, readable designs that guide visitors without overwhelming them.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES / BENEFITS SECTION ============ -->
+  <section class="services" id="services">
+    <div class="container">
+      <h2 class="section-title">What I Offer</h2>
+      <p class="section-subtitle">Services tailored for small businesses and creatives</p>
+
+      <!-- Card layout using grid -->
+      <div class="cards-grid">
+        <div class="card">
+          <h3>Landing Pages</h3>
+          <p>A single, focused page that introduces your product and drives visitors to act.</p>
+          <a href="#contact" class="card-link">Learn more &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Portfolio Sites</h3>
+          <p>Showcase your work with a personal site that feels like you and grows with your projects.</p>
+          <a href="#contact" class="card-link">Learn more &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Small Business Sites</h3>
+          <p>A multi-page website to help local businesses reach more customers online.</p>
+          <a href="#contact" class="card-link">Learn more &rarr;</a>
+        </div>
+        <div class="card">
+          <h3>Redesigns</h3>
+          <p>Already have a site that feels outdated? I'll give it a fresh, modern look.</p>
+          <a href="#contact" class="card-link">Learn more &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ IMAGE / SHOWCASE SECTION ============ -->
+  <section class="showcase" id="gallery">
+    <div class="container showcase-inner">
+      <div class="showcase-image">
+        <img
+          src="https://images.pexels.com/photos/326501/pexels-photo-326501.jpeg?auto=compress&cs=tinysrgb&w=800"
+          alt="Designer working on a website"
+        />
+      </div>
+      <div class="showcase-text">
+        <h2>Design That Tells Your Story</h2>
+        <p>
+          Every project starts with a conversation. I take the time to understand
+          what you do and who you're trying to reach, then build something that
+          reflects that clearly.
+        </p>
+        <ul class="checklist">
+          <li>Custom layouts built from scratch</li>
+          <li>Easy-to-read typography and spacing</li>
+          <li>Accessible and search-friendly markup</li>
+        </ul>
+        <a href="#contact" class="btn btn-primary">Start a Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer id="contact">
+    <div class="container footer-inner">
+      <div class="footer-col">
+        <h4>PixelForge</h4>
+        <p>Frontend development and web design for people who care about the details.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contact</h4>
+        <p>Email: hello@pixelforge.dev</p>
+        <p>Phone: (555) 012-3456</p>
+        <p>Based in Lisbon, Portugal</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow</h4>
+        <div class="social-links">
+          <a href="#">Twitter</a>
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Dribbble</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 PixelForge. Built with HTML &amp; CSS.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
